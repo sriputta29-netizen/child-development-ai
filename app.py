@@ -1,10 +1,22 @@
+# -----------------------------------------------------------------------------
+# 🌟 ส่วนซ่อมแซมและดักจับปัญหา OpenCV บน Linux Cloud (ห้ามลบเด็ดขาด)
+# -----------------------------------------------------------------------------
+import sys
+import os
+try:
+    import cv2
+except ImportError:
+    # หากระบบ Linux หลักขาดไฟล์แชร์ ให้ทำการสั่งติดตั้งเวอร์ชันไร้หน้าจอสำรองเข้าเฉพาะเซสชันทันที
+    os.system(f"{sys.executable} -m pip install opencv-python-headless --upgrade")
+    import cv2
+# -----------------------------------------------------------------------------
+
 import streamlit as st
 import cv2
 import mediapipe as mp
 import numpy as np
 import tensorflow as tf
 import joblib
-import os
 from collections import Counter
 
 # ตั้งค่าหน้าเว็บให้สวยงามและเป็นหน้ากากแบบกว้าง
