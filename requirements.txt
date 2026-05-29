@@ -1,6 +1,6 @@
 streamlit
 tensorflow
-mediapipe==0.10.11
+mediapipe
 opencv-python-headless
 joblib
 numpy
