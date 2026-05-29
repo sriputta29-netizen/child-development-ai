@@ -1,7 +1,7 @@
 streamlit
-tensorflow
+tensorflow-cpu
 mediapipe
-opencv-python-headless
+opencv-python
 joblib
 numpy
 pandas
